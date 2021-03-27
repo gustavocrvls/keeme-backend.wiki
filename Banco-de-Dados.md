@@ -1,0 +1,1 @@
+![database-diagram](https://github.com/gustavocrvls/gestor-de-accs/blob/main/docs/diagrama_do_banco_de_dados.png)
